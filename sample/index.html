@@ -14,11 +14,12 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:"Zen Maru Gothic",system-ui,sans-serif;line-height:1.8;font-weight:500}
 a{color:inherit}
 .note{background:#3b2f25;color:#fff;text-align:center;font-size:12px;padding:5px 10px}
-header{position:sticky;top:0;z-index:5;background:rgba(251,246,236,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header{background:var(--cream)}
+.navwrap{position:sticky;top:0;z-index:5;background:rgba(251,246,236,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 .bar{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px 18px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:20px}
 .open{font-size:13px;font-weight:700;background:#e6f1dc;color:var(--leaf);border-radius:999px;padding:4px 12px;white-space:nowrap}
-nav.menu{max-width:960px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;padding:0 12px 8px;scrollbar-width:none}
+nav.menu{max-width:960px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}
 nav.menu a{flex:none;text-decoration:none;font-size:14px;font-weight:700;color:var(--sub);padding:4px 10px;border-radius:999px}
 nav.menu a:hover{background:#f1e7d6}
 .w{max-width:960px;margin:0 auto;padding:0 18px}
@@ -27,7 +28,7 @@ nav.menu a:hover{background:#f1e7d6}
 .hero .copy{padding:20px 18px 8px;max-width:960px;margin:0 auto}
 .hero h1{font-size:clamp(28px,7vw,44px);line-height:1.35;margin:0 0 8px;font-weight:900}
 .hero p{margin:0;color:var(--sub)}
-section{padding:44px 0;border-top:1px dashed var(--line)}
+section{scroll-margin-top:56px;padding:44px 0;border-top:1px dashed var(--line)}
 h2{font-size:24px;font-weight:900;margin:0 0 4px;display:flex;align-items:center;gap:10px}
 h2 small{font-size:12px;letter-spacing:.15em;color:var(--leaf);font-weight:700}
 .lead{color:var(--sub);margin:0 0 18px}
@@ -87,8 +88,10 @@ footer{padding:30px 18px 90px;text-align:center;color:var(--sub);font-size:13px}
     <a class="brand" href="#top"><svg width="34" height="34" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="#f4b740"/><path d="M14 52 Q40 30 66 52 L66 66 Q40 76 14 66z" fill="#4f8a3c"/><path d="M40 46 V30" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M40 34 Q30 26 24 30 Q30 38 40 36z M40 32 Q50 22 56 26 Q50 34 40 34z" fill="#fff"/></svg>ひだまり農園</a>
     <span class="open">営業中 8:00〜17:00</span>
   </div>
-  <nav class="menu"><a href="#live">今の売場</a><a href="#kodawari">こだわり</a><a href="#story">農家の話</a><a href="#shun">旬カレンダー</a><a href="#news">お知らせ</a><a href="#insta">インスタ</a><a href="#access">アクセス</a></nav>
 </header>
+<div class="navwrap">
+  <nav class="menu"><a href="#live">今の売場</a><a href="#kodawari">こだわり</a><a href="#story">農家の話</a><a href="#shun">旬カレンダー</a><a href="#news">お知らせ</a><a href="#insta">インスタ</a><a href="#access">アクセス</a></nav>
+</div>
 
 <div class="hero" id="top">
   <svg viewBox="0 0 960 420" role="img" aria-label="畑と直売所のイラスト">
