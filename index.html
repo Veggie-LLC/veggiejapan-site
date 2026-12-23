@@ -60,12 +60,16 @@ textarea{min-height:140px}
 footer{background:var(--ink);color:#ddd;padding:36px 20px;font-size:14px}
 footer .in{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center}
 footer a{color:#ddd}footer .cp{width:100%;color:#888;font-size:12px;margin:0}
+.omoi .in{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:56px;align-items:center}
+.omoi video{display:block;width:100%;aspect-ratio:9/16;background:#152a50;border:2px solid var(--ink)}
+.omoi p{font-size:18px;margin:0 0 14px;max-width:30em;word-break:auto-phrase;text-wrap:balance}
+@media(max-width:760px){.omoi .in{grid-template-columns:1fr;gap:26px}.omoi video{max-width:340px;margin:0 auto}.omoi .tx{order:-1}}
 </style>
 </head>
 <body>
 <header><div class="hin">
   <a class="word" href="#top"><img src="/logo.png" alt="Veggie" height="32"></a>
-  <nav><a href="#mievegi">見えベジ</a><a href="#price">料金</a><a href="#company">会社概要</a><a class="navcta" href="#contact">お問い合わせ</a></nav>
+  <nav><a href="#omoi">想い</a><a href="#mievegi">見えベジ</a><a href="#price">料金</a><a href="#company">会社概要</a><a class="navcta" href="#contact">お問い合わせ</a></nav>
 </div></header>
 
 <main id="top">
@@ -76,6 +80,15 @@ footer a{color:#ddd}footer .cp{width:100%;color:#888;font-size:12px;margin:0}
     <div class="btns"><a class="btn solid" href="https://veggie.co.jp" target="_blank" rel="noopener">売場を見る</a><a class="btn" href="https://mievegi.com/camera.html">カメラを申し込む</a></div>
   </div>
   <div class="peekbox"><a class="cover" href="https://veggie.co.jp" target="_blank" rel="noopener" aria-label="見えベジで売場を見る"></a><iframe src="https://veggie-llc.github.io/mievegi-test/?embed=peek" title="見えベジ いまの売場" loading="eager"></iframe></div>
+</div></section>
+
+<section id="omoi" class="omoi"><div class="in">
+  <video controls playsinline preload="none" poster="/video/omoi.jpg" aria-label="動画：無人直売所という文化と、見えベジを始めた理由（56秒・音が出ます）"><source src="/video/omoi.mp4" type="video/mp4"></video>
+  <div class="tx">
+    <h2>信じる心は、<br>そのままに。</h2>
+    <p>店番も、レジもない。それでも成り立つ無人直売所は、日本らしい風景だと思います。</p>
+    <p>この風景をなくしたくない。その思いから、見えベジを始めました。</p>
+  </div>
 </div></section>
 
 <section id="mievegi"><div class="in">
